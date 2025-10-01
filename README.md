@@ -1,4 +1,6 @@
 # 🌸 Flower Image Classifier
+
+## 📌 Overview
 A deep learning project that classifies 102 different species of flowers using TensorFlow and transfer learning. The project consists of two parts: a Jupyter notebook for model development and training, and a command line application for inference.
 
 ## 📂 Project Structure
@@ -78,7 +80,7 @@ A deep learning project that classifies 102 different species of flowers using T
 
 ## 📧 Developer
 Developed as part of the AI Programming with Python Nanodegree program
-- 💼 [LinkedIn](https://www.linkedin.com/in/nadeenabuhilweh/)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/nadeen-abu-hilweh/)  
 - 🐙 [GitHub](https://github.com/nadeen218)  
 
 
