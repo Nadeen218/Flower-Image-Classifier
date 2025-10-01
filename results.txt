@@ -1,0 +1,28 @@
+Loading model from flower_image_classifier_model.h5...
+Classifying image: ./test_images/orange_dahlia.jpg
+
+Top 5 Predictions:
+----------------------------------------
+1. 65 - 0.2863 (28.63%)
+2. 58 - 0.1976 (19.76%)
+3. 4 - 0.1601 (16.01%)
+4. 62 - 0.0640 (6.40%)
+5. 99 - 0.0634 (6.34%)
+Loading model from flower_image_classifier_model.h5...
+Classifying image: ./test_images/orange_dahlia.jpg
+
+Top 3 Predictions:
+----------------------------------------
+1. 65 - 0.2863 (28.63%)
+2. 58 - 0.1976 (19.76%)
+3. 4 - 0.1601 (16.01%)
+Loading model from flower_image_classifier_model.h5...
+Classifying image: ./test_images/orange_dahlia.jpg
+
+Top 5 Predictions:
+----------------------------------------
+1. osteospermum - 0.2863 (28.63%)
+2. orange dahlia - 0.1976 (19.76%)
+3. english marigold - 0.1601 (16.01%)
+4. black-eyed susan - 0.0640 (6.40%)
+5. blanket flower - 0.0634 (6.34%)
