@@ -79,7 +79,8 @@ A deep learning project that classifies 102 different species of flowers using T
 * Udacity for the project framework and guidance
 
 ## 📧 Developer
-Developed as part of the AI Programming with Python Nanodegree program
+Nadeen Abu Hilweh
+This project developed as part of the AI Programming with Python Nanodegree program (Udacity)
 - 💼 [LinkedIn](https://www.linkedin.com/in/nadeen-abu-hilweh/)  
 - 🐙 [GitHub](https://github.com/nadeen218)  
 
